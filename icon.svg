@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Layered memory">
+  <rect x="6" y="12" width="52" height="12" rx="3" fill="#4C7DF0" opacity="0.35"/>
+  <rect x="6" y="26" width="52" height="12" rx="3" fill="#4C7DF0" opacity="0.6"/>
+  <rect x="6" y="40" width="52" height="12" rx="3" fill="#4C7DF0"/>
+  <circle cx="14" cy="18" r="2" fill="#FFFFFF"/>
+  <circle cx="14" cy="32" r="2" fill="#FFFFFF"/>
+  <circle cx="14" cy="46" r="2" fill="#FFFFFF"/>
+  <rect x="21" y="17" width="24" height="2" rx="1" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="21" y="31" width="30" height="2" rx="1" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="21" y="45" width="20" height="2" rx="1" fill="#FFFFFF" opacity="0.9"/>
+</svg>

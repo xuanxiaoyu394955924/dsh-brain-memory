@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Brain (layered memory)",
+    "description": "Layered memory for DSH: mainly to fix model forgetting, not to save tokens; stores identity rules, user profile, workspace facts, principles/error patterns, progress and handoffs in local files, with 9 memory_* tools. Retrieval injection with model rerank is ON by default (may add a small token cost; relevant local memory goes to your chosen model provider); dream and reflection are OFF by default. Entry points: the Brain badge, Settings > Plugins > Brain, and /memory. Turning off the master switch stops automatic injection and background model tasks."
+  }
+}

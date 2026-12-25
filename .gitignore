@@ -1,0 +1,19 @@
+# 备份与临时物，不进版本库
+# 备份统一放这两个目录（历史归档），本地会一直变大但不该提交
+*.bak*
+backups/
+_backup/
+
+# 变异测试 / 临时脚本的残留
+*.mutbak
+*.mut.out
+tests/_*.mjs
+# 本地私有工具：读取真实记忆库并列出个人词表，不提交到公开仓库
+tests/tools/build-fixture.mjs
+
+# 常见噪声
+node_modules/
+*.tgz
+.DS_Store
+Thumbs.db
+*.log

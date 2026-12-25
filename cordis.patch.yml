@@ -1,0 +1,11 @@
+- insert:
+    - id: brain
+      name: dsh-brain-memory
+      config:
+        # 注入身份准则全文、MANIFEST 全文与读图规则到系统提示；内容稳定，不改这些文件就不击穿前缀缓存。
+        inject: true
+        # dream 与脑洞会额外调用模型（默认模型自动跟随会话或可用 flash 档），保持关闭直到显式开启。
+        dream: false
+        ideas: false
+        # 检索记忆注入默认开启（非影子，带模型重排），保证不调设置也能用主要功能；会消耗少量额外 token。
+        injectProcess: true
