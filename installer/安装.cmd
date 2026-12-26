@@ -3,7 +3,7 @@ chcp 65001 >nul
 setlocal enabledelayedexpansion
 
 rem ============================================================
-rem  dsh-brain 一键安装
+rem  dsh-brain-memory 一键安装
 rem  双击运行即可。会自动找到 DSH 的安装目录和当前 profile。
 rem ============================================================
 

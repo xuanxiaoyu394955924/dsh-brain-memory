@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-	id: 'dsh-brain',
+	id: 'dsh-brain-memory',
 	factory(require) {
 		const React = require('react');
 		// react-dom is provided by the shell (dsh-our-free-model portals the same way).
@@ -1419,7 +1419,7 @@ window.__ModuleLoader__.load({
 						scoped.slots.register(
 							{
 								name: 'plugins.bundle.config',
-								key: 'dsh-brain',
+								key: 'dsh-brain-memory',
 								inject: () => {
 									currentNs();
 									return { hooks: { form: currentForm() }, modelOptions: probeModels(), usage: probeUsage() };

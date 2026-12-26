@@ -529,7 +529,7 @@ function sliceBlock(src, startMarker) {
 
 // ── Metadata / docs / privacy ──────────────────────────────────────
 {
-	check('R6 package version 0.4.3', pkg.version === '0.4.3', pkg.version);
+	check('R6 package version 0.4.4', pkg.version === '0.4.4', pkg.version);
 	check('R6 package not private', pkg.private === undefined);
 	check('R6 engines.dsh declared', pkg.engines?.dsh === '^0.3.0-rc.4', JSON.stringify(pkg.engines));
 	check('R6 LICENSE in files', Array.isArray(pkg.files) && pkg.files.includes('LICENSE'));

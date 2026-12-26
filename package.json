@@ -1,6 +1,6 @@
 {
   "name": "dsh-brain-memory",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "type": "module",
   "description": "Layered local memory for DeepSeek Harness (DSH): constant system-prompt memory section, workspace project facts, memory tools, handoffs, dream distillation and self-reflection.",
   "author": "xuanxiaoyu394955924",

@@ -50,6 +50,7 @@ const SUITES = [
 	['2026-12-25 修复', 'fixes-20261225.test.mjs'],
 	['memo 并发注入回归', 'regress-memo-race.test.mjs'],
 	['2026-12-25 发布前修复', 'release-20261225.test.mjs'],
+	['改名一致性回归（v0.4.4）', 'rename-consistency.test.mjs'],
 	['设置面板渲染（分组/折叠/默认值）', 'ui-settings.test.mjs'],
 ];
 

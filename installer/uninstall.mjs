@@ -1,5 +1,5 @@
 /**
- * Uninstall dsh-brain from a DSH profile.
+ * Uninstall dsh-brain-memory from a DSH profile.
  *
  * Removes the dependency and bundle row, then runs pnpm install so the
  * lockfile and node_modules stay consistent. Never deletes memory data
@@ -14,7 +14,7 @@ import path from 'node:path'
 import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 
-const PACKAGE_NAME = 'dsh-brain'
+const PACKAGE_NAME = 'dsh-brain-memory'
 const exists = (p) => { try { fs.accessSync(p); return true } catch { return false } }
 const isDir = (p) => { try { return fs.statSync(p).isDirectory() } catch { return false } }
 

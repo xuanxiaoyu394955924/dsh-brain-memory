@@ -1,5 +1,5 @@
 /**
- * One-click installer for dsh-brain.
+ * One-click installer for dsh-brain-memory.
  *
  * Run from install.cmd (which locates a Node runtime, preferably DSH's own
  * Electron via ELECTRON_RUN_AS_NODE=1). Safe to re-run: it is idempotent and
@@ -23,7 +23,7 @@ import { fileURLToPath } from 'node:url'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
 const PACKAGE_DIR = path.resolve(HERE, '..')
-const PACKAGE_NAME = 'dsh-brain'
+const PACKAGE_NAME = 'dsh-brain-memory'
 
 // ---------------------------------------------------------------------------
 // CLI
@@ -219,7 +219,7 @@ async function findTgz() {
     let names
     try { names = fs.readdirSync(dir) } catch { continue }
     const hits = names
-      .filter((n) => /^dsh-brain-\d[^/]*\.tgz$/.test(n))
+      .filter((n) => /^dsh-brain-memory-\d[^/]*\.tgz$/.test(n))
       .sort()
       .reverse()
     if (hits.length > 0) return path.join(dir, hits[0])
@@ -228,7 +228,7 @@ async function findTgz() {
 }
 const tgz = await findTgz()
 if (!tgz) {
-  console.error('[错误] 找不到 dsh-brain-*.tgz，尝试过脚本同目录、dist/ 与包目录。')
+  console.error('[错误] 找不到 dsh-brain-memory-*.tgz，尝试过脚本同目录、dist/ 与包目录。')
   console.error('可用 --tgz=<path> 指定。')
   process.exit(2)
 }
